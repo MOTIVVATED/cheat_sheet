@@ -1,0 +1,9 @@
+﻿01.02.2026 / день 2
+
+урок 38 ссылочные и значимые типы | стек и куча reference and value types c#
+
+struct, enum 	=>  	value types 		=> stack
+class 		=> 	reference types 	=> heap
+
+F12 - зайти в метаданные
+
